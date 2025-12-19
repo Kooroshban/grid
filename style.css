@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --violet: hsl(263, 55%, 52%);
+  --violet-border: hsl(264, 82%, 70%);
+  --dark-gray-blue: hsl(217, 19%, 35%);
+  --dark-black-blue: hsl(219, 29%, 14%);
+  --white: hsl(0, 0%, 100%);
+  --light-gray: hsl(0, 0%, 81%);
+  --light-gray-blue: hsl(210, 46%, 95%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 10px;
+}
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Barlow Semi Condensed";
+  background-color: var(--light-gray-blue);
+  line-height: 1.1;
+}
+main {
+  display: grid;
+  width: 1110px;
+  margin: 67px;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas:
+    "b-1 b-1 b-2 b-3"
+    "b-4 b-5 b-5 b-3";
+  gap: 3.2rem;
+}
+img {
+  width: 2.8rem;
+  height: 2.8rem;
+  border: var(--violet-border);
+  border-radius: 50%;
+}
+p {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--light-gray);
+  opacity: 0.7;
+}
+.profile {
+  display: flex;
+  gap: 1.7rem;
+}
+.box1 {
+  grid-area: b-1;
+  position: relative;
+  background-color: var(--violet);
+  /* cp از [telegram name] HP & [github]https://github.com/Hesaneprh/verified-Graduate-grid/blob/main/style.css*/
+  background-image: url(./image/bg-pattern-quotation.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-size: 12rem;
+  background-position: right 5rem top 0;
+  /* done cp */
+  border-radius: 8px;
+  padding: 2.4rem 3.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  box-shadow: 2.5rem 3rem 2.5rem -2.5rem hsla(217, 19%, 35%, 0.25);
+  cursor: auto;
+}
+/*? این چرا کار نمی کنه */
+/* .box1::before{
+  content:  url(./image/bg-pattern-quotation.svg);
+  background-image: url(./image/bg-pattern-quotation.svg);
+  position: absolute;
+  right: -1px;
+  top: 1px;
+  z-index: 1;
+} */
+.box2 {
+  grid-area: b-2;
+  background-color: var(--dark-gray-blue);
+  border-radius: 8px;
+  padding: 2.4rem 3.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  box-shadow: 2.5rem 3rem 2.5rem -2.5rem hsla(217, 19%, 35%, 0.25);
+  cursor: auto;
+}
+.box3 {
+  cursor: auto;
+  grid-area: b-3;
+  background-color: var(--white);
+  border-radius: 8px;
+  padding: 2.4rem 3.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  box-shadow: 2.5rem 3rem 2.5rem -2.5rem hsla(217, 19%, 35%, 0.25);
+}
+.box4 {
+  grid-area: b-4;
+  background-color: var(--white);
+  border-radius: 8px;
+  padding: 2.4rem 3.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  box-shadow: 2.5rem 3rem 2.5rem -2.5rem hsla(217, 19%, 35%, 0.25);
+  cursor: auto;
+}
+.box5 {
+  grid-area: b-5;
+  background-color: var(--dark-black-blue);
+  border-radius: 8px;
+  padding: 2.4rem 3.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  box-shadow: 2.5rem 3rem 2.5rem -2.5rem hsla(217, 19%, 35%, 0.25);
+  cursor: auto;
+}
+.t-p {
+  font-size: 13px;
+  font-weight: 500;
+  color: white;
+}
+.t-p-daark {
+  font-size: 13px;
+  font-weight: 500;
+  color: black;
+}
+.bold-text {
+  font-size: 2rem;
+  margin-bottom: 4px;
+  color: var(--white);
+  opacity: 1;
+}
+.bold-text-dark {
+  font-size: 2rem;
+  margin-bottom: 4px;
+  color: var(--dark-gray-blue);
+  opacity: 1;
+}
+.p-dark {
+  color: var(--dark-gray-blue);
+}
+.p-t-profill {
+  font-weight: 400;
+  font-size: 1.1rem;
+}
+.p-text {
+  line-height: 1.4;
+}
+.p-dipe-dark {
+  color: var(--white);
+}
+.bold-text-dipe-dark {
+  font-size: 2rem;
+  margin-bottom: 4px;
+  color: black;
+  opacity: 1;
+}
